@@ -1,0 +1,8 @@
+// Breeze OS source RRO reproducing MindTheGapps ATVOverlay framework resources
+// (originally a prebuilt overlay APK, which PRODUCT_COPY_FILES cannot install).
+runtime_resource_overlay {
+    name: "BreezeAtvGappsOverlay",
+    resource_dirs: ["res"],
+    sdk_version: "current",
+    vendor: true,
+}
