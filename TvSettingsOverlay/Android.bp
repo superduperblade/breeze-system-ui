@@ -1,0 +1,7 @@
+// Breeze OS runtime resource overlay for TvSettings.
+runtime_resource_overlay {
+    name: "BreezeTvSettingsOverlay",
+    resource_dirs: ["res"],
+    sdk_version: "current",
+    vendor: true,
+}

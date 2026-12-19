@@ -1,0 +1,7 @@
+// Breeze OS runtime resource overlay for Android TV SystemUI.
+runtime_resource_overlay {
+    name: "BreezeSystemUiOverlay",
+    resource_dirs: ["res"],
+    sdk_version: "current",
+    vendor: true,
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Breeze OS TvSettings palette overlays (only resources known to exist in TvSettings). -->
+<resources>
+    <!-- Legacy TvSettings colors -->
+    <color name="background">#FF0A111B</color>
+    <color name="settings_background">#FF0A111B</color>
+    <color name="lb_preference_decor_list_background">#FF0A111B</color>
+    <color name="content_title_text_color">#FFF5F7FB</color>
+    <color name="content_breadcrumb_text_color">#FF95A3B8</color>
+    <color name="list_item_unselected_text_color">#FFE8EEF7</color>
+    <color name="tv_white">#FFF5F7FB</color>
+    <color name="preference_icon_color">#FF8CC8FF</color>
+
+    <!-- TwoPanelSettingsLib colors -->
+    <color name="tp_fragment_container_background_color">#FF0A111B</color>
+    <color name="tp_preview_panel_background_color">#FF111823</color>
+    <color name="tp_preference_panel_background_color">#FF0A111B</color>
+    <color name="tp_preference_brand_color">#FF7FC4FF</color>
+    <color name="tp_preference_item_primary_text_default_color">#FFF5F7FB</color>
+    <color name="tp_preference_item_secondary_text_default_color">#FF95A3B8</color>
+    <color name="tp_preference_category_text_color">#FF8CC8FF</color>
+    <color name="tp_preference_decor_title_text_color">#FFF5F7FB</color>
+    <color name="tp_preference_switch_track_on_default_color">#FF7FC4FF</color>
+    <color name="tp_preference_switch_track_decoration_on_default_color">#FF7FC4FF</color>
+    <color name="tp_preference_icon_default_background_color">#267FC4FF</color>
+    <color name="info_title_text_color">#FFF5F7FB</color>
+    <color name="info_subtitle_text_color">#FF95A3B8</color>
+</resources>

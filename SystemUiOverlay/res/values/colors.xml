@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Breeze OS SystemUI (Android TV) palette: glass dark + sky accent. -->
+<resources>
+    <color name="system_bar_background_opaque">#CC0A111B</color>
+    <color name="status_bar_clock_color">#FFF5F7FB</color>
+
+    <color name="recents_tv_card_background_color">#E6111823</color>
+    <color name="recents_tv_card_title_text_color">#FFF5F7FB</color>
+    <color name="recents_tv_dismiss_text_color">#CCB8C7DA</color>
+    <color name="recents_tv_text_shadow_color">#66000000</color>
+
+    <color name="tv_volume_dialog_circle">#1AB8DCFF</color>
+    <color name="tv_volume_dialog_seek_bar_background">#66B8C7DA</color>
+    <color name="tv_volume_dialog_seek_bar_fill">#FF7FC4FF</color>
+    <color name="tv_volume_dialog_accent">#FF7FC4FF</color>
+    <color name="tv_audio_recording_indicator_icon_background">#CC101823</color>
+    <color name="tv_audio_recording_indicator_stroke">#667FC4FF</color>
+</resources>
